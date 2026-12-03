@@ -453,9 +453,3 @@ docker exec airflow_autodealer \
 ```text
 http://localhost:8081
 ```
-
----
-
-## Что планируется развивать
-1. ClickHouse как аналитический serving layer;
-2. Apache Superset.
