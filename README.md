@@ -290,13 +290,7 @@ http://localhost:8081
 - городу;
 - автомобилю.
 
-<img width="1234" height="762" alt="sales1" src="screens/power_bi/sales1.png" />
-
-
-Также реализовано переключение между режимами
-анализа продаж и Contribution Margin.
-
-<img width="1241" height="770" alt="sales2" src="screens/power_bi/sales2.png" />
+![Продажи авто](screens/power_bi/продажи_авто.jpg)
 
 
 ### 2. Эффективность интернет-рекламы
@@ -335,15 +329,9 @@ Sales
 - source;
 - device;
 - browser;
-- city;
-- brand;
-- class;
-- model;
 - pageviews.
 
-<img width="1197" height="783" alt="ads1" src="screens/power_bi/ads1.png" />
-
-<img width="1240" height="867" alt="ads2" src="screens/power_bi/ads2.png" />
+![Эффективность маркетинга](screens/power_bi/эффективность_маркетинга.jpg)
 
 
 ---
@@ -452,6 +440,10 @@ http://localhost:8081
 
 ---
 
-## Что планируется развивать
-1. ClickHouse как аналитический serving layer;
-2. Apache Superset.
+## 🤝 Контакты и сотрудничество
+
+Если вам интересно внедрение или улучшение BI-отчетности, а также развитие DWH (Data Warehouse), я буду рад продемонстрировать архитектуру данных и дашборды вживую на созвоне.
+
+**Мои контакты:**
+*   **Telegram:** [@ilia_lugovoi](https://t.me/ilia_lugovoi)
+*   **Портфолио:** [ilia-lugovoi.tilda.ws](https://ilia-lugovoi.tilda.ws/)
